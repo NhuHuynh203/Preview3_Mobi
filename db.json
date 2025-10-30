@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "name": "Cà chua hữu cơ",
+      "price": 25000,
+      "dvi": "kg",
+      "dmuc": "Củ quả",
+      "id": "3"
+    },
+    {
+      "name": "Bắp cải tím",
+      "price": 15000,
+      "dvi": "trái",
+      "dmuc": "Rau xanh",
+      "id": "4"
+    },
+    {
+      "name": "Cà chua",
+      "price": 5000,
+      "dvi": "kg",
+      "dmuc": "Rau quả",
+      "id": "8e8a"
+    }
+  ]
+}
